@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto_Serif:ital,wght@0,300;0,400;0,700;1,300&amp;family=Manrope:wght@200;300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed-variant": "#5d4201",
+                    "outline-variant": "#444748",
+                    "on-surface": "#e5e2e1",
+                    "primary-fixed-dim": "#e9c176",
+                    "on-secondary": "#2e3034",
+                    "primary-container": "#1a1000",
+                    "on-tertiary-container": "#887c67",
+                    "surface-tint": "#e9c176",
+                    "surface-bright": "#3a3939",
+                    "secondary-fixed": "#e2e2e6",
+                    "primary-fixed": "#ffdea5",
+                    "on-secondary-container": "#b7b8bc",
+                    "on-error": "#690005",
+                    "surface-variant": "#353534",
+                    "tertiary-fixed-dim": "#d3c5ad",
+                    "error-container": "#93000a",
+                    "outline": "#8e9192",
+                    "secondary-container": "#47494d",
+                    "on-background": "#e5e2e1",
+                    "surface-container-highest": "#353534",
+                    "on-tertiary-fixed": "#221b0b",
+                    "secondary-fixed-dim": "#c5c6ca",
+                    "tertiary": "#d3c5ad",
+                    "surface-dim": "#131313",
+                    "inverse-surface": "#e5e2e1",
+                    "on-primary-container": "#997836",
+                    "inverse-primary": "#775a19",
+                    "on-primary-fixed": "#261900",
+                    "tertiary-container": "#181104",
+                    "secondary": "#c5c6ca",
+                    "inverse-on-surface": "#313030",
+                    "surface-container-high": "#2a2a2a",
+                    "on-surface-variant": "#c4c7c7",
+                    "primary": "#e9c176",
+                    "error": "#ffb4ab",
+                    "surface": "#131313",
+                    "background": "#131313",
+                    "on-primary": "#412d00",
+                    "surface-container": "#201f1f",
+                    "on-tertiary-fixed-variant": "#4f4533",
+                    "on-secondary-fixed": "#1a1c1f",
+                    "surface-container-lowest": "#0e0e0e",
+                    "on-error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#45474a",
+                    "tertiary-fixed": "#f0e0c8",
+                    "surface-container-low": "#1c1b1b",
+                    "on-tertiary": "#382f1e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-header {
+            background: rgba(19, 19, 19, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary/30">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#131313]/80 backdrop-blur-xl transition-colors duration-500">
+<div class="flex justify-between items-center w-full px-8 py-6 max-w-[1920px] mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#e9c176] cursor-pointer" data-icon="menu">menu</span>
+</div>
+<div class="text-2xl font-['Noto_Serif'] tracking-[0.2em] text-[#e9c176]">ROYAL DRIVE</div>
+<div class="flex items-center gap-8 font-['Manrope'] tracking-widest uppercase text-[10px] hidden md:flex">
+<a class="text-[#c5c6ca] hover:text-[#e9c176] transition-all duration-300" href="#">Коллекция</a>
+<a class="text-[#e9c176] border-b border-[#e9c176]/30" href="#">Гарантии</a>
+<a class="text-[#c5c6ca] hover:text-[#e9c176] transition-all duration-300" href="#">Клуб</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#e9c176] cursor-pointer" data-icon="account_circle">account_circle</span>
+</div>
+</div>
+</header>
+<main class="pt-32">
+<!-- Hero Section -->
+<section class="px-8 md:px-24 mb-32 relative overflow-hidden">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row gap-16 items-end">
+<div class="w-full md:w-3/5">
+<span class="text-primary font-label tracking-[0.3em] uppercase text-xs mb-6 block">Стандарты качества</span>
+<h1 class="text-5xl md:text-7xl font-headline font-light tracking-tight mb-8 leading-tight">
+                            Гарантия идеальной сделки.
+                        </h1>
+<p class="text-secondary text-lg md:text-xl font-light max-w-xl leading-relaxed">
+                            Мы берем на себя все риски, чтобы вы могли наслаждаться вождением. Каждое решение подкреплено экспертизой и финансовой ответственностью.
+                        </p>
+</div>
+<div class="w-full md:w-2/5 aspect-[4/5] relative overflow-hidden group">
+<img alt="Luxury car headlight detail" class="object-cover w-full h-full grayscale hover:grayscale-0 transition-all duration-700" data-alt="extreme close-up of a high-end luxury car headlight with intricate glass textures and chrome accents in a dark studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBt9aGyCFTcelsUjkpEmZeHp-Kv9An8Amw_Kc-t-jc32q0DGXBgSryVqIUxfJZeLvXrkoenZe9qQUEdWgRqmJxXRFuTu79iflCxsOIkrHul8z_4sN5BWQG84BCCIFTcv749OCKZzBdOulcYE0gVeFo8_sYOqlwiE8v3OZV3uUaqm420d1Af6XmS2uvP3OYo_IiIkw0yfBi9nPjUAVKVzj7DxZxikwLPKT38_MXo48RdnfseNBZvBcrWtEPvvXATAomAzVDQ8aH2Qvw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid Audit Section -->
+<section class="px-8 md:px-24 mb-40">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Юридическая чистота -->
+<div class="md:col-span-7 bg-surface-container-high p-12 relative group overflow-hidden">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-primary text-4xl mb-8" data-icon="gavel">gavel</span>
+<h3 class="text-3xl font-headline font-light mb-6">Юридическая чистота</h3>
+<ul class="space-y-4 text-secondary/80 font-light">
+<li class="flex items-center gap-4">
+<span class="w-1.5 h-1.5 bg-primary"></span> Проверка полной истории владения
+                            </li>
+<li class="flex items-center gap-4">
+<span class="w-1.5 h-1.5 bg-primary"></span> Отсутствие залогов и обременений
+                            </li>
+<li class="flex items-center gap-4">
+<span class="w-1.5 h-1.5 bg-primary"></span> Экспертное сопровождение документов
+                            </li>
+</ul>
+</div>
+<div class="absolute right-[-10%] bottom-[-10%] opacity-10 group-hover:opacity-20 transition-opacity duration-500">
+<span class="material-symbols-outlined text-[240px]" data-icon="description">description</span>
+</div>
+</div>
+<!-- Финансовая безопасность -->
+<div class="md:col-span-5 bg-primary-container p-12 border-l border-primary/10">
+<span class="material-symbols-outlined text-primary text-4xl mb-8" data-icon="shield_with_heart">shield_with_heart</span>
+<h3 class="text-3xl font-headline font-light mb-6 text-primary">Финансовая безопасность</h3>
+<p class="text-secondary font-light leading-relaxed mb-8">
+                        Использование аккредитивных счетов и полная страховка каждой транзакции гарантируют неприкосновенность ваших активов.
+                    </p>
+<div class="flex items-baseline gap-2">
+<span class="text-4xl font-headline text-primary">100%</span>
+<span class="text-[10px] uppercase tracking-widest text-secondary">Защита средств</span>
+</div>
+</div>
+<!-- Технический аудит -->
+<div class="md:col-span-12 grid md:grid-cols-2 bg-surface-container-lowest overflow-hidden">
+<div class="p-12 md:p-20 flex flex-col justify-center">
+<h3 class="text-4xl font-headline font-light mb-8 italic">Технический аудит</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+<div>
+<div class="text-primary font-headline text-2xl mb-2">150</div>
+<div class="text-[10px] uppercase tracking-widest text-secondary">Точек диагностики</div>
+<p class="text-sm mt-4 text-secondary/60">От проверки компрессии двигателя до состояния нитей обогрева.</p>
+</div>
+<div>
+<div class="text-primary font-headline text-2xl mb-2">LCP</div>
+<div class="text-[10px] uppercase tracking-widest text-secondary">Толщина покрытия</div>
+<p class="text-sm mt-4 text-secondary/60">Микронная точность измерения каждого кузовного элемента.</p>
+</div>
+<div class="sm:col-span-2 pt-6">
+<div class="flex items-center gap-4 py-4 border-t border-white/5">
+<span class="material-symbols-outlined text-primary" data-icon="terminal">terminal</span>
+<span class="text-sm font-light">Компьютерная диагностика всех электронных систем</span>
+</div>
+</div>
+</div>
+</div>
+<div class="h-[400px] md:h-full">
+<img alt="Detailed car engine inspection" class="w-full h-full object-cover" data-alt="close-up of a high-performance engine being inspected by a professional tool with clean dramatic lighting in a modern workshop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYvnVRB6-kAfyaVnkpU4_zWNUOFsa_856knRqbXbEHHKrVD227nNymTgwsVO70ExpI2kpSIjUKQ_pcXvf1H532BXxwPD9E97RWPKL7qzB9Vrt0naMN_bgF9JTANbzHhXgWDPRhrjR6NYbSWKv2Ijsu-QOcoOAFnNOJLYAMW6AIxVGo26nqdzBs17XjakODirYZbhdj1zxKo2t-8s5mUQY1yFyQhu5GENDlHufhlqxw0nipzD2XU4LRlB5bGFLMcXz0hz11io3kRFc"/>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="px-8 md:px-24 mb-40 text-center">
+<div class="max-w-3xl mx-auto py-24 border-y border-white/5 relative">
+<div class="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2 px-8 bg-background italic font-headline text-primary">Royal Standards</div>
+<h2 class="text-4xl md:text-5xl font-headline font-light mb-12 leading-tight">Готовы к новому уровню <br/>уверенности?</h2>
+<a class="inline-block bg-primary text-on-primary px-12 py-5 tracking-[0.2em] uppercase text-xs font-semibold hover:bg-primary-fixed-dim transition-all duration-300 rounded-none" href="#">
+                    Узнать больше о наших стандартах
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#0e0e0e] w-full py-20 px-12 border-t border-[#2a2a2a]/20">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-12 w-full max-w-7xl mx-auto">
+<div class="flex flex-col gap-6">
+<div class="font-['Noto_Serif'] italic text-[#e9c176] text-2xl">ROYAL DRIVE</div>
+<div class="font-['Manrope'] text-[10px] uppercase tracking-[0.15em] font-light text-[#c5c6ca]/50 max-w-xs leading-relaxed">
+                    © 2024 ROYAL DRIVE. ИСКУССТВО ПРЕВОСХОДСТВА.<br/>
+                    Ваш проводник в мире исключительных автомобилей.
+                </div>
+</div>
+<div class="flex flex-wrap gap-x-12 gap-y-6">
+<a class="font-['Manrope'] text-[10px] uppercase tracking-[0.15em] font-light text-[#c5c6ca]/50 hover:text-[#e9c176] transition-colors duration-300" href="#">Коллекция</a>
+<a class="font-['Manrope'] text-[10px] uppercase tracking-[0.15em] font-light text-[#e9c176]" href="#">Гарантии</a>
+<a class="font-['Manrope'] text-[10px] uppercase tracking-[0.15em] font-light text-[#c5c6ca]/50 hover:text-[#e9c176] transition-colors duration-300" href="#">Приватный клуб</a>
+<a class="font-['Manrope'] text-[10px] uppercase tracking-[0.15em] font-light text-[#c5c6ca]/50 hover:text-[#e9c176] transition-colors duration-300" href="#">Контакты</a>
+</div>
+<div class="flex flex-col items-end gap-4">
+<div class="text-[#e9c176] font-headline text-lg tracking-wider">+996 500298102</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-[#c5c6ca]/50 text-xl cursor-pointer hover:text-[#e9c176] transition-colors" data-icon="share">share</span>
+<span class="material-symbols-outlined text-[#c5c6ca]/50 text-xl cursor-pointer hover:text-[#e9c176] transition-colors" data-icon="mail">mail</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

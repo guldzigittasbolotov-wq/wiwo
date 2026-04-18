@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700;900&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-container": "#47494d",
+                    "on-error": "#690005",
+                    "tertiary-container": "#181104",
+                    "on-background": "#e5e2e1",
+                    "on-primary-fixed-variant": "#5d4201",
+                    "on-secondary-container": "#b7b8bc",
+                    "surface-container": "#201f1f",
+                    "secondary-fixed": "#e2e2e6",
+                    "on-tertiary": "#382f1e",
+                    "inverse-surface": "#e5e2e1",
+                    "surface-variant": "#353534",
+                    "outline-variant": "#444748",
+                    "on-primary-fixed": "#261900",
+                    "on-tertiary-fixed-variant": "#4f4533",
+                    "on-tertiary-container": "#887c67",
+                    "on-tertiary-fixed": "#221b0b",
+                    "surface-dim": "#131313",
+                    "surface-container-highest": "#353534",
+                    "primary-fixed-dim": "#e9c176",
+                    "surface-bright": "#3a3939",
+                    "primary": "#e9c176",
+                    "outline": "#8e9192",
+                    "tertiary": "#d3c5ad",
+                    "error-container": "#93000a",
+                    "surface-container-low": "#1c1b1b",
+                    "on-surface": "#e5e2e1",
+                    "surface": "#131313",
+                    "surface-tint": "#e9c176",
+                    "surface-container-lowest": "#0e0e0e",
+                    "tertiary-fixed": "#f0e0c8",
+                    "primary-container": "#1a1000",
+                    "surface-container-high": "#2a2a2a",
+                    "on-primary": "#412d00",
+                    "error": "#ffb4ab",
+                    "inverse-on-surface": "#313030",
+                    "on-error-container": "#ffdad6",
+                    "secondary": "#c5c6ca",
+                    "on-secondary": "#2e3034",
+                    "on-primary-container": "#997836",
+                    "tertiary-fixed-dim": "#d3c5ad",
+                    "on-surface-variant": "#c4c7c7",
+                    "background": "#131313",
+                    "primary-fixed": "#ffdea5",
+                    "secondary-fixed-dim": "#c5c6ca",
+                    "inverse-primary": "#775a19",
+                    "on-secondary-fixed": "#1a1c1f",
+                    "on-secondary-fixed-variant": "#45474a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      body {
+        background-color: #131313;
+        color: #e5e2e1;
+        font-family: 'Manrope', sans-serif;
+      }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-card {
+        background: rgba(42, 42, 42, 0.6);
+        backdrop-filter: blur(20px);
+      }
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background selection:bg-primary/30">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#131313]/80 backdrop-blur-xl flex justify-between items-center px-8 h-20 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#e9c176] cursor-pointer scale-95 duration-200">menu</span>
+</div>
+<div class="text-2xl font-['Noto_Serif'] font-black text-[#e9c176] tracking-[0.2em]">ЛЮКС</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant/20 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="profile avatar of a sophisticated user in high-end luxury app" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBu41uPATWYZEDDEHJJ1BrF9S-aftHQD9T1pfMB_X3VZKvHi5TRfp7EPWtL7xbbg76ZoU9uLY4xSva-iBhTaT7X4dFRX3WZ1pBAGLC2HvBrKTq2RutPG9XgDZFn0HIlF9LkLBPt1wQ917WVnCOHmFLI3GBnbgefQ3k3__3iIhtjyZYRQrbkE0Fy1slou8qMtmI14NZpC_VFE1sIy8a3XbQD9GEULd68wL_4GJrlydtFB02qZwhh3v650US16f9t8zdRFrFvxa0xLN8"/>
+</div>
+</header>
+<main class="pb-32">
+<!-- Hero Section -->
+<section class="relative min-h-screen flex flex-col justify-end pt-20">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="dramatic profile of a Ferrari SF90 Stradale in Rosso Corsa parked on a coastal road at twilight, cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAV6LH93eiybH6ubWsm3M6lGj-RjCCksPf5J7_Xp1khYDNSSoBuAjPu69RRglQDFjoJbfEVeKBVO_DPlul1oqNxAASO6tmxE0DdeHi214Ec9lg2fUE_DZPdV3R1I7Qkqe8RzBEMpI-GZ5SAtOWTHl0bm8FA8n4fFWrmCAI3N4uJTkvwFO80i2_aTSxpipXPkMb9Obe2ObcBLYsZaz2DjqRB76BzolFFeqx69UjGsL4TwD0hsgvEZisVZejPcTzM2zkmG5UptmnZr4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 px-8 pb-16 lg:px-24">
+<h1 class="text-6xl md:text-8xl font-headline font-black text-white tracking-tighter mb-4 opacity-90">
+                    Ferrari SF90 Stradale
+                </h1>
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
+<div>
+<p class="text-primary font-body text-xl tracking-[0.2em] mb-2">СТОИМОСТЬ</p>
+<p class="text-4xl md:text-5xl font-headline font-bold text-white">от 45,000,000 ₽</p>
+</div>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-on-primary px-10 py-5 font-label font-bold text-sm tracking-widest uppercase hover:bg-primary/90 transition-all active:scale-95">
+                            Забронировать тест-драйв
+                        </button>
+<button class="border border-primary/40 text-primary px-10 py-5 font-label font-bold text-sm tracking-widest uppercase hover:bg-primary/10 transition-all active:scale-95">
+                            Конфигуратор
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Bento Grid -->
+<section class="px-8 lg:px-24 py-24">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-surface-container-high p-10 flex flex-col justify-between min-h-[240px]">
+<span class="text-secondary/60 font-label tracking-widest uppercase text-xs">Динамика</span>
+<div>
+<p class="text-5xl font-headline font-bold text-primary mb-2">2.5 сек.</p>
+<p class="text-on-surface/80 font-body">Разгон 0-100 км/ч</p>
+</div>
+</div>
+<div class="bg-surface-container-high p-10 flex flex-col justify-between min-h-[240px]">
+<span class="text-secondary/60 font-label tracking-widest uppercase text-xs">Силовая установка</span>
+<div>
+<p class="text-4xl font-headline font-bold text-primary mb-2">V8 Plug-in Hybrid</p>
+<p class="text-on-surface/80 font-body">Инженерный шедевр Маранелло</p>
+</div>
+</div>
+<div class="bg-surface-container-high p-10 flex flex-col justify-between min-h-[240px]">
+<span class="text-secondary/60 font-label tracking-widest uppercase text-xs">Мощность</span>
+<div>
+<p class="text-5xl font-headline font-bold text-primary mb-2">1000 л.с.</p>
+<p class="text-on-surface/80 font-body">Суммарная отдача системы</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Technology Immersive -->
+<section class="px-8 lg:px-24 py-24 flex flex-col lg:flex-row gap-16 items-center">
+<div class="w-full lg:w-1/2">
+<h2 class="text-4xl md:text-6xl font-headline font-bold text-white mb-8 leading-tight">Технологии будущего</h2>
+<p class="text-secondary text-lg leading-relaxed mb-10 font-body">
+                    SF90 Stradale — это первый в истории Ferrari серийный гибридный автомобиль с подзарядкой от электросети. Три электродвигателя работают в синергии с мощным V8, обеспечивая невероятный уровень контроля и мгновенный крутящий момент. Это не просто автомобиль, это манифест технологического превосходства.
+                </p>
+<div class="space-y-6">
+<div class="flex gap-6 items-start">
+<span class="material-symbols-outlined text-primary text-3xl">bolt</span>
+<div>
+<h4 class="text-white font-bold mb-1">eDrive Mode</h4>
+<p class="text-secondary/70 text-sm">Полностью бесшумное движение на электротяге до 25 км.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<span class="material-symbols-outlined text-primary text-3xl">settings_input_component</span>
+<div>
+<h4 class="text-white font-bold mb-1">eSSC Система</h4>
+<p class="text-secondary/70 text-sm">Электронный контроль бокового скольжения нового поколения.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-1/2 aspect-square relative">
+<img class="w-full h-full object-cover brightness-75" data-alt="close-up of the Ferrari SF90 steering wheel with advanced touch controls and carbon fiber accents, warm luxury lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrh7Yuw_EmmPncNc3auSst3xJTdTTN8HqJdg6SKCN2FmfjvLsZCvNa2htUh_Ly3_LSvUxLvpNA_DSYFFrYp4G3HFzNhzt4DcMd1IIuHWJDV4qM95zxpudEMdn1heDufpvC9g0CsbjkB1k3EHHfsZpZqjlfaDOaGoCtUJ0MivzkzxOJeQubwD_6NIHACEY-jAMdW7ZauatzRpQMc0g6R2ODko0qZzq6zZn74IPy6bBlsBWUwQHeyMjt8h4deOmkPJlBa36fJ4oaI1U"/>
+<div class="absolute -bottom-8 -left-8 bg-primary p-8 hidden md:block">
+<p class="text-on-primary font-headline font-black text-4xl">Hybrid</p>
+<p class="text-on-primary/80 text-xs tracking-widest uppercase">Performance</p>
+</div>
+</div>
+</section>
+<!-- Gallery Asymmetric -->
+<section class="px-8 lg:px-24 py-24">
+<h3 class="text-primary font-body tracking-[0.4em] uppercase text-sm mb-12 text-center">Галерея совершенства</h3>
+<div class="grid grid-cols-12 gap-6">
+<div class="col-span-12 md:col-span-8 overflow-hidden aspect-[16/9]">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="front view of red Ferrari SF90 Stradale in a high-tech minimalist garage with neon light accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAR83TyhZGbXIipYYZI01gD4Isx1ZyAgKSt35uRX5JIe68lgetl6f9HBZqmD-Vj46n2Pzq6c1tA-N8Yo-Dnyj4ZWCU7xseXXVk4AuUi1phPBvRyHABORAxJV1DRruJvQYn76J4pq9QOhQHYymxoTa6MN73k5IG2yQ9ONZ4Dc4Lmo9gJXI9gVNfHDJo3hZbm6_scaT7_ArLGgY61nOugkYj2-XmdrJ517pTdXWbjKG897T_RZDNblf6Bi76_eSsYiesOf8POkmz-x9A"/>
+</div>
+<div class="col-span-12 md:col-span-4 overflow-hidden aspect-[4/5]">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="luxury interior of a Ferrari showing premium black leather seats and carbon fiber console with gold stitching" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAM-IYOR6tjXCTr8pSCaMilB7t5qm0UoKpAab7xN6QBpQsGhn5rhomry2HsckRZYdNLxC7jOOE-MbcHTHvjUyWtmMMOCPN_hf8flDE3X-eU8f6Anm2KwXr6tNKFCIhNRoB8xFEKM7MplLgnPB5QfT7HApbHqOIHDXS8ksXHsbIOqo6zmsbEUtXT8TLT8EdURqReaFaZRUXgkK69jkYXp-50o5olqYEF3pK9ftgDPNpv8jaRTqhLNoOI4IDeWwFyunmj6EXgLyblfZY"/>
+</div>
+<div class="col-span-12 md:col-span-4 overflow-hidden aspect-[1/1]">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="macro shot of the Ferrari prancing horse emblem on the wheel hub with brushed metal texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQW55a8BfkYVQYPHQmSKS-3F9q5hQj40SkqWUFlmossI1mbhQTBSvwaAsAVoq3pRUGGyO9Vw0NC8oItaLmKMclJtu95PIEKWX7oAcd74VbRImfX7WeuqcBn0hiMgpZtDuhamOO8OY33YIzPbefQA-Hl63biKK_MRGrLkl8Wz8oHEhybI9U9nhiiJZ4tHCvyiTExQUOiZgI4iJUiGMBwoRC2OoS-p05USRJg5bsyyvx1Xn4zrfboCCRfbfPBkrah7oKghOYOPtsvyg"/>
+</div>
+<div class="col-span-12 md:col-span-8 overflow-hidden aspect-[21/9]">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="wide shot of the rear of a Ferrari SF90 Stradale showing the active spoiler and quad exhaust at sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARaUxgw5Tdeo5kirSfn5WOw8rU4_gNSQ9QRSud0mPJ6dm8-iZXB7NrjJaCtD_SXOQWcmMIlwEt_HCopykTNr8ELiNGNH3GFHx1t1Dkpfi_B11ceuSpAKgU3FAQS5B2nQs3gmor6Hsl7Dzn_htcWiW2TwRPl3yu0WSyUXhBn7LcweErqhfI9UfxJtLnBVzRquGNjaxmMMVoG6QOb8f2cmb7vhmOYM_hsLPMwJyBaP40qkVinrn6oPmrYx-jykn9llziK_HA9v5FcJw"/>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center h-20 px-6 pb-safe bg-[#131313]/90 backdrop-blur-2xl z-50 rounded-t-lg shadow-[0_-4px_20px_rgba(0,0,0,0.5)]">
+<a class="flex flex-col items-center justify-center text-[#c5c6ca] opacity-60 hover:opacity-100 transition-all" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Manrope'] text-[10px] font-medium uppercase tracking-widest mt-1">Главная</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#e9c176] scale-110" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">directions_car</span>
+<span class="font-['Manrope'] text-[10px] font-medium uppercase tracking-widest mt-1">Каталог</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#c5c6ca] opacity-60 hover:opacity-100 transition-all" href="#">
+<span class="material-symbols-outlined">event_note</span>
+<span class="font-['Manrope'] text-[10px] font-medium uppercase tracking-widest mt-1">Записи</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#c5c6ca] opacity-60 hover:opacity-100 transition-all" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Manrope'] text-[10px] font-medium uppercase tracking-widest mt-1">Профиль</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@300;400;700&amp;family=Manrope:wght@300;400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary": "#412d00",
+                    "surface-bright": "#3a3939",
+                    "on-error": "#690005",
+                    "on-error-container": "#ffdad6",
+                    "on-tertiary-fixed": "#221b0b",
+                    "on-secondary-fixed": "#1a1c1f",
+                    "on-tertiary": "#382f1e",
+                    "outline": "#8e9192",
+                    "surface-container-lowest": "#0e0e0e",
+                    "on-secondary": "#2e3034",
+                    "on-tertiary-container": "#887c67",
+                    "outline-variant": "#444748",
+                    "secondary-container": "#47494d",
+                    "on-surface-variant": "#c4c7c7",
+                    "surface-container": "#201f1f",
+                    "background": "#131313",
+                    "surface-container-high": "#2a2a2a",
+                    "primary-fixed-dim": "#e9c176",
+                    "surface-dim": "#131313",
+                    "on-secondary-container": "#b7b8bc",
+                    "on-secondary-fixed-variant": "#45474a",
+                    "on-primary-fixed-variant": "#5d4201",
+                    "error-container": "#93000a",
+                    "inverse-on-surface": "#313030",
+                    "tertiary": "#d3c5ad",
+                    "primary-fixed": "#ffdea5",
+                    "tertiary-container": "#181104",
+                    "surface-variant": "#353534",
+                    "surface-container-highest": "#353534",
+                    "tertiary-fixed": "#f0e0c8",
+                    "secondary-fixed": "#e2e2e6",
+                    "surface": "#131313",
+                    "tertiary-fixed-dim": "#d3c5ad",
+                    "secondary": "#c5c6ca",
+                    "inverse-primary": "#775a19",
+                    "primary": "#e9c176",
+                    "error": "#ffb4ab",
+                    "on-primary-container": "#997836",
+                    "on-surface": "#e5e2e1",
+                    "primary-container": "#1a1000",
+                    "surface-tint": "#e9c176",
+                    "on-tertiary-fixed-variant": "#4f4533",
+                    "surface-container-low": "#1c1b1b",
+                    "inverse-surface": "#e5e2e1",
+                    "on-primary-fixed": "#261900",
+                    "secondary-fixed-dim": "#c5c6ca",
+                    "on-background": "#e5e2e1"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        input::-webkit-calendar-picker-indicator {
+            filter: invert(1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body selection:bg-primary selection:text-on-primary">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#131313]/80 backdrop-blur-xl flex justify-between items-center px-8 h-20 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#e9c176] cursor-pointer">menu</span>
+</div>
+<div class="text-2xl font-['Noto_Serif'] font-bold text-[#e9c176] tracking-[0.2em]">ЛЮКС</div>
+<div class="flex items-center">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center overflow-hidden border border-outline-variant/15">
+<img alt="Пользователь" class="w-full h-full object-cover" data-alt="Close-up portrait of a sophisticated man in a dark tailored suit with soft cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiCRGEeMb_Q5WnoFq5LDLoB2oj-Bg3EiscVozzH-8O8abq7GYslb7Mh7UFe_6LHRoAwp-9eoQCXT8Cd6PZEfe2zpdpur9ybnz8VCe0E2KkiI8SPzI6t4AAclAfssU8mx4WvoGYxyAsZKQhz7A0eGUk8D48R2z3ML5icMbwUt2xq-ACZeVGErmT5rV1tEMqC_IVoKJ1yNFQPHXOF7P8xfFMZJrmBdCxfV1xreqjjPcVaINO2QNXequauSdqnZU0T3jJsje4AIhWG6Q"/>
+</div>
+</div>
+</header>
+<main class="pt-32 pb-32 px-6 md:px-12 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+<!-- Summary Side -->
+<div class="lg:col-span-5 space-y-12">
+<div class="space-y-4">
+<h1 class="font-headline text-5xl md:text-6xl font-light leading-tight text-on-surface">Запись на <br/><span class="text-primary italic">тест-драйв</span></h1>
+<p class="text-secondary font-light max-w-md leading-relaxed opacity-70">Почувствуйте безупречную динамику и комфорт флагманских моделей Royal Drive в сопровождении персонального менеджера.</p>
+</div>
+<!-- Car Summary Card -->
+<div class="relative group overflow-hidden rounded-lg bg-surface-container-low p-1">
+<div class="relative aspect-video rounded-lg overflow-hidden">
+<img alt="Выбранный автомобиль" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Sleek black luxury sports sedan parked in a minimalist concrete showroom with dramatic overhead lighting and reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCS7WgDAA0zrseZTrvK78uoFSz_a0w-5mg5eF4XCcI1hKsWYXi8etaiQMwtkJknGWrSfL187vc8NrXBocdQAmI1wYGSGRTGj-ZV3d-wEAAshkV60vRu9T2wpt5oJQwC2So_Pf_9-VCsCA8zCgkAIonLL3LVaxTl0jM6_w4ziWVGbMUFYRF9f64CDz0nTPy2WJPmLlpjDm46Wy-eBMeUzBCh7mDX1XJ8De2YJ5lo3KHApdI3nx_AH-wuE8rIY9n2tpq0dMlkWBKt-BI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-transparent to-transparent"></div>
+</div>
+<div class="p-8 space-y-6">
+<div>
+<div class="text-[10px] font-label uppercase tracking-[0.3em] text-primary mb-2">Выбранная модель</div>
+<h2 class="font-headline text-3xl font-light">Phantom Series II</h2>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<p class="text-[10px] font-label uppercase tracking-widest text-outline mb-1">Двигатель</p>
+<p class="text-on-surface font-medium">V12 6.75L</p>
+</div>
+<div>
+<p class="text-[10px] font-label uppercase tracking-widest text-outline mb-1">Мощность</p>
+<p class="text-on-surface font-medium">563 л.с.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Booking Form Side -->
+<div class="lg:col-span-7">
+<form class="space-y-12">
+<!-- Step 1: Model & Preferences -->
+<div class="space-y-8">
+<div class="flex items-center gap-4">
+<span class="text-primary font-headline text-2xl italic">01</span>
+<h3 class="text-lg font-headline tracking-widest uppercase">Выбор конфигурации</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2 group">
+<label class="text-[10px] font-label uppercase tracking-widest text-outline group-focus-within:text-primary transition-colors">Модель автомобиля</label>
+<select class="w-full bg-transparent border-b border-outline-variant/30 py-3 text-on-surface focus:border-primary focus:ring-0 transition-all appearance-none cursor-pointer">
+<option class="bg-surface-container">Phantom Series II</option>
+<option class="bg-surface-container">Ghost Extended</option>
+<option class="bg-surface-container">Cullinan SUV</option>
+<option class="bg-surface-container">Spectre Electric</option>
+</select>
+</div>
+<div class="space-y-2 group">
+<label class="text-[10px] font-label uppercase tracking-widest text-outline group-focus-within:text-primary transition-colors">Тип маршрута</label>
+<select class="w-full bg-transparent border-b border-outline-variant/30 py-3 text-on-surface focus:border-primary focus:ring-0 transition-all appearance-none cursor-pointer">
+<option class="bg-surface-container">Городской бизнес-центр</option>
+<option class="bg-surface-container">Загородная трасса</option>
+<option class="bg-surface-container">Индивидуальный маршрут</option>
+</select>
+</div>
+</div>
+</div>
+<!-- Step 2: Date & Time -->
+<div class="space-y-8">
+<div class="flex items-center gap-4">
+<span class="text-primary font-headline text-2xl italic">02</span>
+<h3 class="text-lg font-headline tracking-widest uppercase">Время визита</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2 group">
+<label class="text-[10px] font-label uppercase tracking-widest text-outline group-focus-within:text-primary transition-colors">Желаемая дата</label>
+<input class="w-full bg-transparent border-b border-outline-variant/30 py-3 text-on-surface focus:border-primary focus:ring-0 transition-all cursor-pointer" type="date"/>
+</div>
+<div class="space-y-4">
+<label class="text-[10px] font-label uppercase tracking-widest text-outline">Доступные слоты</label>
+<div class="grid grid-cols-3 gap-2">
+<button class="py-2 text-sm border border-outline-variant/30 hover:border-primary hover:text-primary transition-all" type="button">10:00</button>
+<button class="py-2 text-sm border border-primary text-primary transition-all bg-primary/5" type="button">12:30</button>
+<button class="py-2 text-sm border border-outline-variant/30 hover:border-primary hover:text-primary transition-all" type="button">15:00</button>
+<button class="py-2 text-sm border border-outline-variant/30 hover:border-primary hover:text-primary transition-all" type="button">17:30</button>
+<button class="py-2 text-sm border border-outline-variant/30 opacity-30 cursor-not-allowed" type="button">19:00</button>
+<button class="py-2 text-sm border border-outline-variant/30 hover:border-primary hover:text-primary transition-all" type="button">20:30</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Step 3: Contact Info -->
+<div class="space-y-8">
+<div class="flex items-center gap-4">
+<span class="text-primary font-headline text-2xl italic">03</span>
+<h3 class="text-lg font-headline tracking-widest uppercase">Личные данные</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2 group">
+<label class="text-[10px] font-label uppercase tracking-widest text-outline group-focus-within:text-primary transition-colors">Имя и фамилия</label>
+<input class="w-full bg-transparent border-b border-outline-variant/30 py-3 text-on-surface focus:border-primary focus:ring-0 transition-all placeholder:text-outline-variant/50" placeholder="Александр Романов" type="text"/>
+</div>
+<div class="space-y-2 group">
+<label class="text-[10px] font-label uppercase tracking-widest text-outline group-focus-within:text-primary transition-colors">Телефон</label>
+<input class="w-full bg-transparent border-b border-outline-variant/30 py-3 text-on-surface focus:border-primary focus:ring-0 transition-all placeholder:text-outline-variant/50" placeholder="+7 (900) 000-00-00" type="tel"/>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="pt-8 flex flex-col sm:flex-row items-center gap-8">
+<button class="w-full sm:w-auto px-12 py-5 bg-primary text-on-primary font-label font-bold uppercase tracking-widest text-xs hover:brightness-110 active:scale-95 transition-all" type="submit">
+                            Подтвердить бронирование
+                        </button>
+<p class="text-[10px] font-label uppercase tracking-widest text-outline text-center sm:text-left">
+                            Нажимая кнопку, вы соглашаетесь с <br/> <a class="text-secondary underline underline-offset-4 hover:text-primary" href="#">политикой конфиденциальности</a>
+</p>
+</div>
+</form>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 bg-[#131313]/90 backdrop-blur-2xl flex justify-around items-center h-24 pb-6 px-4 w-full shadow-[0_-10px_40px_rgba(0,0,0,0.5)]">
+<a class="flex flex-col items-center justify-center text-[#c5c6ca] opacity-60 hover:opacity-100 transition-opacity" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-tighter">Главная</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#c5c6ca] opacity-60 hover:opacity-100 transition-opacity" href="#">
+<span class="material-symbols-outlined mb-1">directions_car</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-tighter">Каталог</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#e9c176] scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">calendar_today</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-tighter">Записи</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#c5c6ca] opacity-60 hover:opacity-100 transition-opacity" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-tighter">Профиль</span>
+</a>
+</nav>
+</body></html>

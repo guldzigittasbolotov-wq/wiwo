@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#e9c176",
+                    "on-primary-fixed": "#261900",
+                    "surface-container-high": "#2a2a2a",
+                    "on-surface": "#e5e2e1",
+                    "outline-variant": "#444748",
+                    "on-primary-fixed-variant": "#5d4201",
+                    "on-tertiary-container": "#887c67",
+                    "secondary-fixed-dim": "#c5c6ca",
+                    "on-error": "#690005",
+                    "outline": "#8e9192",
+                    "inverse-surface": "#e5e2e1",
+                    "surface-dim": "#131313",
+                    "tertiary-container": "#181104",
+                    "surface-container-low": "#1c1b1b",
+                    "secondary-fixed": "#e2e2e6",
+                    "surface-container-highest": "#353534",
+                    "primary-container": "#1a1000",
+                    "surface-container": "#201f1f",
+                    "primary": "#e9c176",
+                    "on-secondary-container": "#b7b8bc",
+                    "primary-fixed-dim": "#e9c176",
+                    "primary-fixed": "#ffdea5",
+                    "error-container": "#93000a",
+                    "background": "#131313",
+                    "on-tertiary": "#382f1e",
+                    "on-error-container": "#ffdad6",
+                    "on-secondary": "#2e3034",
+                    "tertiary-fixed": "#f0e0c8",
+                    "tertiary-fixed-dim": "#d3c5ad",
+                    "surface-variant": "#353534",
+                    "surface-container-lowest": "#0e0e0e",
+                    "on-surface-variant": "#c4c7c7",
+                    "on-tertiary-fixed-variant": "#4f4533",
+                    "error": "#ffb4ab",
+                    "tertiary": "#d3c5ad",
+                    "on-tertiary-fixed": "#221b0b",
+                    "inverse-on-surface": "#313030",
+                    "on-secondary-fixed-variant": "#45474a",
+                    "secondary": "#c5c6ca",
+                    "on-primary-container": "#997836",
+                    "surface-bright": "#3a3939",
+                    "on-primary": "#412d00",
+                    "inverse-primary": "#775a19",
+                    "surface": "#131313",
+                    "on-background": "#e5e2e1",
+                    "on-secondary-fixed": "#1a1c1f",
+                    "secondary-container": "#47494d"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background selection:bg-primary selection:text-on-primary">
+<header class="fixed top-0 w-full z-50 bg-[#131313]/80 backdrop-blur-xl border-b border-white/5 h-20 flex justify-between items-center px-8">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#e9c176]" data-icon="menu">menu</span>
+</div>
+<div class="text-xl font-bold tracking-[0.2em] text-[#e9c176] font-['Noto_Serif']">
+            ROYAL DRIVE
+        </div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#e9c176]" data-icon="lock">lock</span>
+</div>
+</header>
+<main class="relative min-h-screen pt-20 flex flex-col items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0 opacity-40">
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-background to-background"></div>
+<img alt="Premium Background" class="w-full h-full object-cover" data-alt="close-up of a luxury vintage sports car dashboard in low light with subtle chrome reflections and warm ambient shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAw7-aHA5KANgT3uQj8aAOthSuKYhQzv-FLBF2_Oy9Dlhd1MYsE20K1NV80QyzvlpVSl0DmuLvqWs3D--MuF428HrLnDU0IURiswKzDa774MiRfcq45Yl-Jy_ZTNz3r4kY__3z0FW4-Gx20sgKL5aUnb8ptSlyrhV1U4Aca1YNXPKjyPRHMKnIaPVVWTdryqh_IRJmdenQgVc5mGPLKMGeHhuFwcgDAqZ48KLpFh3Sb7vNWd51r2NL-RIKyxIZtt_Tl2CZvHzZtkGM"/>
+</div>
+<section class="relative z-10 container mx-auto px-6 py-24 flex flex-col items-center max-w-4xl text-center">
+<div class="inline-block py-1 px-4 mb-8 border border-primary/20 bg-primary/5 rounded-lg">
+<span class="text-[0.6875rem] font-bold tracking-[0.3em] uppercase text-primary font-label">Private Membership</span>
+</div>
+<h1 class="text-4xl md:text-6xl lg:text-7xl font-headline font-bold text-on-background leading-tight mb-8 tracking-tight">
+                Закрытый Дайджест <span class="text-primary italic block md:inline">Превосходства</span>
+</h1>
+<p class="text-lg md:text-xl text-secondary font-body max-w-2xl mx-auto leading-relaxed mb-12 opacity-90">
+                Доступ только по приглашениям к эксклюзивной информации о коллекционных моделях, закрытых аукционах и частных автомобильных событиях мирового масштаба.
+            </p>
+<div class="w-full max-w-md bg-surface-container-high/40 backdrop-blur-2xl p-8 rounded-xl border border-white/5 shadow-2xl">
+<form class="flex flex-col gap-6">
+<div class="space-y-1.5 text-left">
+<label class="text-[0.6875rem] uppercase tracking-widest text-secondary/60 font-bold ml-1" for="name">Имя</label>
+<input class="w-full bg-transparent border-b border-outline-variant py-3 px-1 text-on-surface placeholder:text-on-surface-variant/30 focus:outline-none focus:border-primary transition-colors duration-500 font-body" id="name" placeholder="Ваше благородное имя" type="text"/>
+</div>
+<div class="space-y-1.5 text-left">
+<label class="text-[0.6875rem] uppercase tracking-widest text-secondary/60 font-bold ml-1" for="email">E-mail</label>
+<input class="w-full bg-transparent border-b border-outline-variant py-3 px-1 text-on-surface placeholder:text-on-surface-variant/30 focus:outline-none focus:border-primary transition-colors duration-500 font-body" id="email" placeholder="official@luxury.com" type="email"/>
+</div>
+<button class="mt-4 bg-primary text-on-primary py-4 rounded-lg font-bold uppercase tracking-[0.2em] text-xs hover:bg-surface-tint hover:shadow-[0_0_20px_rgba(233,193,118,0.3)] transition-all duration-500 group flex items-center justify-center gap-2" type="submit">
+                        Получить доступ
+                        <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</button>
+<p class="text-[0.625rem] text-center text-secondary/40 font-body px-4">
+                        Отправляя заявку, вы подтверждаете согласие с политикой конфиденциальности клуба Royal Drive.
+                    </p>
+</form>
+</div>
+</section>
+<section class="relative z-10 w-full px-8 pb-12 mt-12">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 container mx-auto">
+<div class="p-6 bg-surface-container-low/50 backdrop-blur border-l border-primary/30">
+<div class="text-primary mb-3">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<h3 class="text-sm font-bold uppercase tracking-widest mb-2 font-headline">Редкие Экземпляры</h3>
+<p class="text-xs text-secondary/70 leading-relaxed">Персональный доступ к лотам, не выходящим на публичный рынок.</p>
+</div>
+<div class="p-6 bg-surface-container-low/50 backdrop-blur border-l border-primary/30">
+<div class="text-primary mb-3">
+<span class="material-symbols-outlined" data-icon="verified_user">verified_user</span>
+</div>
+<h3 class="text-sm font-bold uppercase tracking-widest mb-2 font-headline">Закрытые Клубы</h3>
+<p class="text-xs text-secondary/70 leading-relaxed">Приглашения на тест-драйвы прототипов и презентации в Монако и Дубае.</p>
+</div>
+<div class="p-6 bg-surface-container-low/50 backdrop-blur border-l border-primary/30">
+<div class="text-primary mb-3">
+<span class="material-symbols-outlined" data-icon="insights">insights</span>
+</div>
+<h3 class="text-sm font-bold uppercase tracking-widest mb-2 font-headline">Аналитика Ринга</h3>
+<p class="text-xs text-secondary/70 leading-relaxed">Профессиональные отчеты об инвестиционной привлекательности суперкаров.</p>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-[#0e0e0e] full-width py-12 flex flex-col items-center gap-8 w-full px-8 text-center border-t border-white/5">
+<div class="text-[#e9c176] font-bold tracking-[0.2em] font-headline text-lg">
+            ROYAL DRIVE
+        </div>
+<div class="flex flex-wrap justify-center gap-8 text-[0.6875rem] font-['Manrope'] uppercase tracking-widest text-[#c5c6ca]">
+<a class="text-[#e9c176] underline underline-offset-4 hover:text-white transition-all duration-500" href="tel:+996500298102">+996 500298102</a>
+<a class="hover:text-white transition-all duration-500" href="#">PRIVACY</a>
+<a class="hover:text-white transition-all duration-500" href="#">MEMBERSHIP</a>
+</div>
+<div class="text-[0.6875rem] font-['Manrope'] uppercase tracking-widest text-[#c5c6ca]/50 max-w-lg leading-relaxed">
+            © ROYAL DRIVE. ЭСТЕТИКА ПРЕВОСХОДСТВА.
+        </div>
+</footer>
+</body></html>

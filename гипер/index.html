@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#131313",
+                    "surface-container": "#201f1f",
+                    "surface": "#131313",
+                    "inverse-on-surface": "#313030",
+                    "primary-fixed": "#ffdea5",
+                    "on-tertiary": "#382f1e",
+                    "surface-container-low": "#1c1b1b",
+                    "on-secondary-fixed": "#1a1c1f",
+                    "on-primary-container": "#997836",
+                    "inverse-surface": "#e5e2e1",
+                    "on-secondary-container": "#b7b8bc",
+                    "on-error-container": "#ffdad6",
+                    "on-secondary": "#2e3034",
+                    "surface-bright": "#3a3939",
+                    "surface-container-lowest": "#0e0e0e",
+                    "inverse-primary": "#775a19",
+                    "error-container": "#93000a",
+                    "on-surface": "#e5e2e1",
+                    "secondary-fixed-dim": "#c5c6ca",
+                    "on-tertiary-fixed-variant": "#4f4533",
+                    "background": "#131313",
+                    "primary": "#e9c176",
+                    "on-background": "#e5e2e1",
+                    "on-primary-fixed-variant": "#5d4201",
+                    "error": "#ffb4ab",
+                    "on-surface-variant": "#c4c7c7",
+                    "tertiary-fixed-dim": "#d3c5ad",
+                    "secondary": "#c5c6ca",
+                    "on-tertiary-fixed": "#221b0b",
+                    "primary-container": "#1a1000",
+                    "outline-variant": "#444748",
+                    "surface-container-high": "#2a2a2a",
+                    "surface-tint": "#e9c176",
+                    "primary-fixed-dim": "#e9c176",
+                    "on-error": "#690005",
+                    "on-secondary-fixed-variant": "#45474a",
+                    "on-primary": "#412d00",
+                    "tertiary-container": "#181104",
+                    "tertiary": "#d3c5ad",
+                    "on-tertiary-container": "#887c67",
+                    "on-primary-fixed": "#261900",
+                    "tertiary-fixed": "#f0e0c8",
+                    "secondary-container": "#47494d",
+                    "surface-container-highest": "#353534",
+                    "surface-variant": "#353534",
+                    "secondary-fixed": "#e2e2e6",
+                    "outline": "#8e9192"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(19, 19, 19, 0.8);
+            backdrop-filter: blur(40px);
+        }
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            font-family: 'Manrope', sans-serif;
+        }
+        h1, h2, h3 {
+            font-family: 'Noto Serif', serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#131313]/80 backdrop-blur-xl flex justify-between items-center px-8 h-20 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#e9c176] cursor-pointer">menu</span>
+</div>
+<div class="text-xl font-bold tracking-[0.2em] text-[#e9c176] font-['Noto_Serif'] uppercase">ROYAL DRIVE</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant/20 overflow-hidden">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="high-end professional profile avatar of a luxury car club member" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZXRLZgdvPS935In8mt9UmXBErPIlY1jMeAx_x9Dbk0kut6Uty1pgErXL_nppwYw8hY8ciJNXD1LSrt25QdWwRe5PWswJ3e74Z_dQOD7pwUzXS7I2lpDoijcL0rjOhFLjJ88u_e9HLNdIuKp5fsfBPhOkhqCr9fFSnJw1Kr-0NB2rZui5PocNL9SFFpfSGNjW2qz3UrpXp6knJK8tlO_0w83AwyPWdxkEi1GcxYqMVRQB48hm-qcQIMacsfqFV3dro0h78bK0hC1g"/>
+</div>
+</header>
+<main class="flex-grow pt-32 pb-40 px-6 md:px-12 max-w-7xl mx-auto w-full">
+<!-- Hero Title Section -->
+<div class="mb-20 text-center md:text-left">
+<span class="text-primary tracking-[0.3em] text-[10px] uppercase font-bold mb-4 block">Эксклюзивный доступ</span>
+<h1 class="text-5xl md:text-7xl font-bold mb-6 text-on-surface leading-tight">Наша Коллекция</h1>
+<p class="text-secondary max-w-2xl text-lg font-light leading-relaxed">Вершина инженерной мысли и эстетического совершенства. Представляем вашему вниманию отобранные шедевры мирового автопрома.</p>
+</div>
+<!-- Hypercars Category Section -->
+<section class="mb-24">
+<div class="flex items-baseline justify-between mb-12 border-b border-outline-variant/10 pb-4">
+<h2 class="text-3xl font-bold text-on-surface">Гиперкары</h2>
+<span class="text-primary font-label text-sm tracking-widest uppercase">4 Экземпляра</span>
+</div>
+<!-- Bento Grid Layout for Hypercars -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8">
+<!-- Card 1: Bugatti Chiron (Large Anchor) -->
+<div class="lg:col-span-8 group relative overflow-hidden bg-surface-container rounded-lg">
+<div class="aspect-[16/9] w-full relative">
+<img class="w-full h-full object-cover grayscale-[20%] group-hover:scale-105 transition-transform duration-700" data-alt="sleek dark bugatti chiron parked in a minimalist luxury garage with dramatic rim lighting and shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI7_64e5CwFP3TwuXRAWeNYOVFp8mrYkotW6OHu3LN1RxEWJdksg2RZZU_qSbgRcOb8gy4INYcEBUhucNJoWmqoYWX2yeK7WL5L6R8px3sunrwYH5MX-Cy98YYuRwpFTigL88TUQJKsXdgJvl5NQDdPijaA967hwSpBqeU1GbhOH8iz4aZ6t855ysz_oF4lwMtev-gDkKdzH1IvL8cbFAY26DqtUbA0qsdH7hAFoYOv5E9Q4XpvnlsOZCt_w_rELNedmagbf1bipc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#131313] via-transparent to-transparent opacity-80"></div>
+</div>
+<div class="absolute bottom-0 left-0 p-8 w-full flex flex-col md:flex-row justify-between items-end gap-6">
+<div>
+<h3 class="text-3xl font-bold text-white mb-2">Bugatti Chiron</h3>
+<p class="text-primary font-bold text-xl">P240,000,000</p>
+</div>
+<button class="bg-primary text-on-primary px-10 py-4 text-sm font-bold tracking-widest hover:shadow-[0_0_20px_rgba(233,193,118,0.3)] transition-all uppercase rounded-lg">ПОДРОБНЕЕ</button>
+</div>
+</div>
+<!-- Card 2: Koenigsegg Jesko (Tall Side) -->
+<div class="lg:col-span-4 group relative overflow-hidden bg-surface-container rounded-lg">
+<div class="h-full min-h-[400px] relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="front view of koenigsegg jesko in matte white finish with carbon fiber details in a high-tech studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrQZ41nxtl5TGGO5fguLU7l_btU13akCmS4lH3e1jooMBl-zTylKOYxv3x--hbeeH373_abx4zBphdUwJxpTeVPjK-s3OywcsHltJn1OwsleQM0ke5O-7dP-Ux8VJxPVKFGw1gixY63ThK8AbGEtMdOOittN5S_uBnrqFRrDh-2Hy3_2IULh9v3U2ohln2Dvza-R1SQt3TkSQlyvKua-T1dlI097yl1BZeVsdBwyV3yliUF1NV37-AyGayRhFpkGTZ-pAZnfzgfDA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#131313] to-transparent opacity-70"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<h3 class="text-2xl font-bold text-white mb-2">Koenigsegg Jesko</h3>
+<p class="text-primary font-bold text-lg mb-6">P210,000,000</p>
+<button class="text-primary text-xs font-bold tracking-widest hover:underline decoration-2 underline-offset-8 uppercase">ПОДРОБНЕЕ</button>
+</div>
+</div>
+</div>
+<!-- Card 3: Pagani Huayra (Standard) -->
+<div class="lg:col-span-6 group relative overflow-hidden bg-surface-container rounded-lg">
+<div class="aspect-video w-full relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Pagani Huayra side profile showing aerodynamic lines and gull-wing doors open in a twilight architectural setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFQit50Yu167R47DmaPqguRZQX5aa1L7vrUrrRTutKlMPTtSuamHcWRUdfRWVCN0TChQLh0crnrdi6sRYv7rLF7N5fiBh65afOODCzWgnY0oJUqhwl905HTvVNu9bW6KjINeNdZeWbOQ8XqxrJzjNCYFImhXqNBFvsK3_nAqRgdjx8Oftp9rLYc0HgAZ6wiUqpbu2P2J8b5JjDAtyPkhHQYSBVIwFvp0bJ8_zyqHFO8c-xbiM1tGC3-5kWqGHx-_tVcImFIoJn1wc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#131313] via-transparent to-transparent opacity-80"></div>
+</div>
+<div class="p-8">
+<h3 class="text-2xl font-bold text-white mb-2">Pagani Huayra</h3>
+<p class="text-primary font-bold mb-6">P280,000,000</p>
+<button class="w-full border border-primary/30 text-primary py-4 text-xs font-bold tracking-widest hover:bg-primary hover:text-on-primary transition-colors uppercase rounded-lg">ПОДРОБНЕЕ</button>
+</div>
+</div>
+<!-- Card 4: Rimac Nevera (Standard) -->
+<div class="lg:col-span-6 group relative overflow-hidden bg-surface-container rounded-lg">
+<div class="aspect-video w-full relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Rimac Nevera electric hypercar accelerating on a modern coastal road at dusk with blurred light trails" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvtCYsMHvhHWKQ8E-n2Jus7f1e4oxg8JJy3WtNEtX666SXIUvFjXLhyXjBUAT1daJB3iT4gE0gmexvDI5qbJ70vZgfSwV7b2O0EN6wDwEi1l9v_Yu3EMpR8RbrLNRFwzt0vrye0I9oZfavvg99WcdWWynlpV3PeoOX7DynmEcG--M92CLd2E5oyNpSd0R3gRr5tagWUl0_gS25FeTodh83TEbwcAItodRES23hE4sQgpaxCam-I0LaYHM08-uxSI-xIun4Qul4AQI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#131313] via-transparent to-transparent opacity-80"></div>
+</div>
+<div class="p-8">
+<h3 class="text-2xl font-bold text-white mb-2">Rimac Nevera</h3>
+<p class="text-primary font-bold mb-6">P190,000,000</p>
+<button class="w-full border border-primary/30 text-primary py-4 text-xs font-bold tracking-widest hover:bg-primary hover:text-on-primary transition-colors uppercase rounded-lg">ПОДРОБНЕЕ</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Contact Footer Area -->
+<footer class="mt-32 pt-16 border-t border-outline-variant/10 text-center md:text-left">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16 mb-20">
+<div>
+<h4 class="text-[#e9c176] font-headline text-lg uppercase tracking-widest mb-6">Royal Drive</h4>
+<p class="text-secondary text-sm leading-relaxed">Ваш проводник в мир абсолютного автомобильного превосходства и безупречного сервиса.</p>
+</div>
+<div>
+<h4 class="text-[#e9c176] font-headline text-lg uppercase tracking-widest mb-6">Контакты</h4>
+<p class="text-on-surface font-body text-xl font-bold">+996 500298102</p>
+<p class="text-secondary text-sm mt-2">info@royaldrive.kg</p>
+</div>
+<div>
+<h4 class="text-[#e9c176] font-headline text-lg uppercase tracking-widest mb-6">Локация</h4>
+<p class="text-secondary text-sm">Центральный офис, Пентхаус Тауэр<br/>Бишкек, Кыргызстан</p>
+</div>
+</div>
+<div class="py-12 text-[10px] uppercase tracking-[0.2em] text-outline flex flex-col md:flex-row justify-between items-center gap-4">
+<span>© 2024 Royal Drive. Все права защищены.</span>
+<div class="flex gap-8">
+<a class="hover:text-primary transition-colors" href="#">Приватность</a>
+<a class="hover:text-primary transition-colors" href="#">Условия</a>
+</div>
+</div>
+</footer>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-6 pb-6 h-24 bg-[#131313]/90 backdrop-blur-2xl z-50 rounded-t-lg shadow-[0_-10px_40px_rgba(0,0,0,0.5)]">
+<a class="flex flex-col items-center justify-center text-[#e9c176] border-t-2 border-[#e9c176] pt-2 transition-all" href="#">
+<span class="material-symbols-outlined mb-1">directions_car</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-tighter">Garage</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#c5c6ca] pt-2 opacity-50 hover:opacity-100 transition-all" href="#">
+<span class="material-symbols-outlined mb-1">explore</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-tighter">Discover</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#c5c6ca] pt-2 opacity-50 hover:opacity-100 transition-all" href="#">
+<span class="material-symbols-outlined mb-1">gavel</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-tighter">Auction</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#c5c6ca] pt-2 opacity-50 hover:opacity-100 transition-all" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-tighter">Profile</span>
+</a>
+</nav>
+</body></html>

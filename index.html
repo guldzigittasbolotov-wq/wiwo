@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html class="dark" lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Royal Drive — Эстетика Превосходства</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@300;400;700&amp;family=Manrope:wght@300;400;500;600&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary": "#412d00",
+                        "surface-bright": "#3a3939",
+                        "on-error": "#690005",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#221b0b",
+                        "on-secondary-fixed": "#1a1c1f",
+                        "on-tertiary": "#382f1e",
+                        "outline": "#8e9192",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-secondary": "#2e3034",
+                        "on-tertiary-container": "#887c67",
+                        "outline-variant": "#444748",
+                        "secondary-container": "#47494d",
+                        "on-surface-variant": "#c4c7c7",
+                        "surface-container": "#201f1f",
+                        "background": "#131313",
+                        "surface-container-high": "#2a2a2a",
+                        "primary-fixed-dim": "#e9c176",
+                        "surface-dim": "#131313",
+                        "on-secondary-container": "#b7b8bc",
+                        "on-secondary-fixed-variant": "#45474a",
+                        "on-primary-fixed-variant": "#5d4201",
+                        "error-container": "#93000a",
+                        "inverse-on-surface": "#313030",
+                        "tertiary": "#d3c5ad",
+                        "primary-fixed": "#ffdea5",
+                        "tertiary-container": "#181104",
+                        "surface-variant": "#353534",
+                        "surface-container-highest": "#353534",
+                        "tertiary-fixed": "#f0e0c8",
+                        "secondary-fixed": "#e2e2e6",
+                        "surface": "#131313",
+                        "tertiary-fixed-dim": "#d3c5ad",
+                        "secondary": "#c5c6ca",
+                        "inverse-primary": "#775a19",
+                        "primary": "#e9c176",
+                        "error": "#ffb4ab",
+                        "on-primary-container": "#997836",
+                        "on-surface": "#e5e2e1",
+                        "primary-container": "#1a1000",
+                        "surface-tint": "#e9c176",
+                        "on-tertiary-fixed-variant": "#4f4533",
+                        "surface-container-low": "#1c1b1b",
+                        "inverse-surface": "#e5e2e1",
+                        "on-primary-fixed": "#261900",
+                        "secondary-fixed-dim": "#c5c6ca",
+                        "on-background": "#e5e2e1"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            backdrop-filter: blur(40px);
+            -webkit-backdrop-filter: blur(40px);
+        }
+        ::-webkit-scrollbar {
+            width: 4px;
+            height: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #131313;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2a2a2a;
+            border-radius: 2px;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary selection:text-on-primary">
+
+    <!-- TopAppBar -->
+    <header class="fixed top-0 w-full z-50 bg-[#131313]/80 backdrop-blur-xl no-line border-none">
+        <nav class="flex justify-between items-center px-8 h-20 w-full">
+            <div class="flex items-center gap-6">
+                <!-- Мобильное меню бургер -->
+                <button id="menuButton" class="material-symbols-outlined text-[#e9c176] cursor-pointer">menu</button>
+                <div id="desktopMenu" class="hidden md:flex gap-8">
+                    <a href="/сайт сб3/index.html" class="font-label text-sm uppercase tracking-widest text-[#e9c176] transition-colors duration-300">Главная</a>
+                    <a href="/сайт сб 4/index.html" class="font-label text-sm uppercase tracking-widest text-[#c5c6ca] hover:text-[#e9c176] transition-colors duration-300">Каталог</a>
+                    <a href="/сайт на сб2/index.html" class="font-label text-sm uppercase tracking-widest text-[#c5c6ca] hover:text-[#e9c176] transition-colors duration-300">Записи</a>
+                </div>
+            </div>
+            <div class="text-2xl font-['Noto_Serif'] font-bold text-[#e9c176] tracking-[0.2em]">ЛЮКС</div>
+            <div class="flex items-center gap-6">
+                <span class="material-symbols-outlined text-[#c5c6ca] cursor-pointer hover:text-[#e9c176]">search</span>
+                <div class="w-10 h-10 rounded-lg bg-surface-container-high border border-outline-variant/15 flex items-center justify-center overflow-hidden">
+                    <img alt="User Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVk0agN2WhH274BBhWQuI9SaGp1jajMcZP_F-yJyWMATS8CjNTXvT5Vs9tDaMDZ2MN__nFXhFsC7a6D0YstqXdTGIKX-Pw_ZHi7p4e1aJA-AS35TOPJN7xqS_Dq83DEDqtY5kBFWW7JIFw88t3B_dfA9yoZgbD_EDM33cfUjtEAoXYjfIS2RPFolhMgbBmwJWXOMM7Znbh2GaXae2NhDCEAi84BFxhRW2jfv1wFy5Vl0cMhT_rrTJ8ZbtMo9pJfTSsToSZUBy43Yk" />
+                </div>
+            </div>
+        </nav>
+        
+        <!-- Мобильное выезжающее меню -->
+        <div id="mobileMenuPanel" class="fixed top-0 left-0 h-full w-64 bg-surface-container-high backdrop-blur-xl z-50 transform -translate-x-full transition-transform duration-300 ease-in-out shadow-xl md:hidden">
+            <div class="p-6 flex flex-col gap-8 mt-20">
+                <button id="closeMenuButton" class="material-symbols-outlined text-primary self-end">close</button>
+                <a href="javascript:void(0)" class="font-label text-sm uppercase tracking-widest text-primary">Главная</a>
+                <a href="javascript:void(0)" class="font-label text-sm uppercase tracking-widest text-secondary hover:text-primary transition">Каталог</a>
+                <a href="javascript:void(0)" class="font-label text-sm uppercase tracking-widest text-secondary hover:text-primary transition">Записи</a>
+                <a href="javascript:void(0)" class="font-label text-sm uppercase tracking-widest text-secondary hover:text-primary transition">Профиль</a>
+            </div>
+        </div>
+        <div id="overlay" class="fixed inset-0 bg-black/50 z-40 hidden md:hidden"></div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img class="w-full h-full object-cover" data-alt="Sleek black modern sports car parked in a minimalist concrete architectural space with dramatic overhead lighting and deep shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDU-Q7PMsUe53aRQIvmbk4Cbm9G0lF3rMmZ_eKCDo0jWO-dO_o1lfLZyNQBXckhr7YIambhWmzxBDNLfIhmndndw0rQqNFChwdN3X2nTql58vKKt5AeBVVnU-3fVC-AD7V5ZDPvEMS1F4VLe_gvIPqPmA4q4hXw_E8UuRpZmgWcg3ipd9Qkhfi5m2OhfM5rUmMnC-r8tWAennGy6WCmVx9hv5Er1EsxIuqpwAEPASpil6oBi30Z0E70dkoNPkZOo28DN9-4Q-P7jlE" />
+                <div class="absolute inset-0 bg-gradient-to-r from-background via-background/60 to-transparent"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+            </div>
+            <div class="container mx-auto px-8 relative z-10">
+                <div class="max-w-3xl">
+                    <span class="font-label text-xs uppercase tracking-[0.5em] text-primary mb-6 block">Эксклюзивный доступ</span>
+                    <h1 class="font-headline text-5xl md:text-8xl font-light leading-tight mb-8">Искусство <br /> <span class="text-primary italic">движения</span></h1>
+                    <p class="text-secondary text-lg md:text-xl font-light mb-12 max-w-lg leading-relaxed">
+                        Royal Drive — это не просто маркетплейс. Это закрытое сообщество ценителей инженерного совершенства и абсолютного комфорта.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-6">
+                         <a href="/колекция/index.html" class="class="bg-primary text-on-primary px-10 py-5 font-label text-sm uppercase tracking-widest hover:brightness-110 transition-all duration-300 rounded-lg"> Смотреть коллекцию</a>
+                            
+                        </button>
+                        <button onclick="javascript:void(0)" class="border border-outline-variant/30 text-on-surface px-10 py-5 font-label text-sm uppercase tracking-widest hover:bg-surface-container-high transition-all duration-300 rounded-lg">
+                            Конфигуратор
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute bottom-12 right-8 hidden xl:flex flex-col gap-4 text-right">
+                <span class="font-headline text-primary text-4xl italic">01</span>
+                <div class="h-[1px] w-24 bg-primary ml-auto"></div>
+                <span class="font-label text-[10px] uppercase tracking-widest text-secondary">Aesthetics of Excellence</span>
+            </div>
+        </section>
+
+        <!-- New Arrivals Section -->
+        <section class="py-32 bg-surface-container-lowest">
+            <div class="container mx-auto px-8 mb-16 flex justify-between items-end">
+                <div>
+                    <h2 class="font-headline text-4xl font-light mb-4 text-on-surface">Новые поступления</h2>
+                    <p class="text-secondary font-light">Последние шедевры мировой индустрии в нашем гараже</p>
+                </div>
+                <button onclick="javascript:void(0)" class="text-primary font-label text-xs uppercase tracking-widest flex items-center gap-2 hover:gap-4 transition-all group">
+                    Весь каталог <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                </button>
+            </div>
+            <div class="flex overflow-x-auto gap-8 px-8 hide-scrollbar snap-x">
+                <!-- Card 1 -->
+                <div class="min-w-[300px] md:min-w-[450px] snap-start group cursor-pointer" onclick="javascript:void(0)">
+                    <div class="relative aspect-[16/10] overflow-hidden rounded-lg mb-6">
+                        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close up profile of a vintage silver luxury sedan driving through a scenic coastal road at twilight with motion blur" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJ83SA2kCQGXTIqfoXxRtB9aJF_YLVr7X0xvbaTvnShgv4CPNmmBPEgAdPvCgCMjD23vztPOOoxinlqqTUTXMmzAg3kYscVnoyWVnmBTd_Z1I2C2I8UXlXx4o2Ncp60uw_5io1iMuHUeQsESxZc9Pd4PajsF9tGaP7YF0ZUUqx3v3Vbfc4sUQhxQYrXal-m34F-7tk_G4MPct_Q3viXofqnmybphyqO-6wcYCSU1-wT2Tb-sfFdvLNmYFu_14r1Zr87pTmzLXl8dk" />
+                        <div class="absolute top-4 left-4 bg-primary text-on-primary px-3 py-1 font-label text-[10px] uppercase tracking-tighter rounded-sm">В наличии</div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                           
+                            <h3 class="font-headline text-xl text-on-surface mb-1">Porsche 911 GT3</h3>
+                            <p class="text-secondary text-sm font-light">2023 • 4,000 км • 510 л.с.</p>
+                            <a href="/порш/index.html">Инфармация</a>
+                        </div>
+                        <span class="font-headline text-primary text-lg">₽28,500,000</span>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="min-w-[300px] md:min-w-[450px] snap-start group cursor-pointer" onclick="javascript:void(0)">
+                    <div class="relative aspect-[16/10] overflow-hidden rounded-lg mb-6">
+                        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Front view of a white futuristic electric supercar in a high-tech laboratory setting with blue ambient neon lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdBLd68X-ih2imAIbrScyNk-i2cGLSd8kVnWtVN4AD55jEEa0AFRmlGn4knOD6lveI6fRLvzGhvaIweEIpe8H5bVMy7lBUg0f_9D64VcGsB_2auTutLClS5d3pC7TT8uYUM_LlUvxPkaTSIHhnvrgSAlGYl6IZyyzDbgZipXzWloSwFR1guqbvWejuAd8ZZ8_-S1kB6N5UxDf_y6KRdw5ZeBIHyrdQOq8Rri1MhaoTWTnnVxx7tSSKjp_TLlfbXmy6EHACjgGLcNU" />
+                        <div class="absolute top-4 left-4 bg-surface-container-high text-primary px-3 py-1 font-label text-[10px] uppercase tracking-tighter rounded-sm">Резерв</div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="font-headline text-xl text-on-surface mb-1">Ferrari SF90 Stradale</h3>
+                            <p class="text-secondary text-sm font-light">2022 • 1,200 км • 1000 л.с.</p>
+                            <a href="/ферари/index.html">Инфармация</a>
+                        </div>
+                        <span class="font-headline text-primary text-lg">₽62,000,000</span>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="min-w-[300px] md:min-w-[450px] snap-start group cursor-pointer" onclick="javascript:void(0)">
+                    <div class="relative aspect-[16/10] overflow-hidden rounded-lg mb-6">
+                        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Side profile of a classic deep blue luxury coupe in a modern minimalist garage with warm wood accents and soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaMEYhgVm9h9gJQRkWpvnSttg4_kBq1fGqQEoyNHX4sUeIrKJvDCTqoOtHWD7VphDT4dhPQnkEgT1j8mzMN3qM6VHD9o0D_UoNJk1HyedS20GeICN4TL33zGyOGe5TSLzhK-iPM3CCaJxtUN7fmOnU86Crpq_zjr2PPGFaptaw_HtoqyfOnfNANIsZnEiJcNxLPfTY8OUY7sBjfKuEWrvPR9R3T7oKUpLkFfiCSY4Fl2v5JTrY0Knh7jauz197lWozFu_3zCLc1So" />
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="font-headline text-xl text-on-surface mb-1">Aston Martin DBS</h3>
+                            <p class="text-secondary text-sm font-light">2023 • Новый • 715 л.с.</p>
+                            <a href="/астин мартин/index.html">Инфармация</a>
+                        </div>
+                        <span class="font-headline text-primary text-lg">₽34,200,000</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Concierge Section (Asymmetric Bento) -->
+        <section class="py-32 bg-background">
+            <div class="container mx-auto px-8">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-stretch">
+                    <div class="md:col-span-7 bg-surface-container-high rounded-lg p-12 flex flex-col justify-between min-h-[500px]">
+                        <div>
+                            <span class="font-label text-xs uppercase tracking-[0.4em] text-primary mb-6 block">Ваш персональный ассистент</span>
+                            <h2 class="font-headline text-5xl font-light text-on-surface mb-8 leading-tight">Консьерж-сервис <br /> полного цикла</h2>
+                            <p class="text-secondary font-light max-w-md leading-relaxed mb-12">Мы берем на себя все заботы: от поиска редких коллекционных экземпляров до логистики, страхования и сервисного обслуживания в любой точке мира.</p>
+                        </div>
+                        <div class="flex items-center gap-12">
+                            <div class="text-center"><p class="font-headline text-3xl text-primary mb-1">15+</p><p class="font-label text-[10px] uppercase text-secondary">Лет опыта</p></div>
+                            <div class="text-center"><p class="font-headline text-3xl text-primary mb-1">24/7</p><p class="font-label text-[10px] uppercase text-secondary">Поддержка</p></div>
+                            <div class="text-center"><p class="font-headline text-3xl text-primary mb-1">100%</p><p class="font-label text-[10px] uppercase text-secondary">Приватность</p></div>
+                        </div>
+                    </div>
+                    <div class="md:col-span-5 grid grid-rows-2 gap-8">
+                        <div class="bg-surface-container relative overflow-hidden rounded-lg group cursor-pointer" onclick="javascript:void(0)">
+                            <img class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-105 transition-transform duration-700" data-alt="Interior of a luxury car with premium leather seats and brushed aluminum details in soft afternoon sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhaZl4QFTRB0dmwvx4K72k-g6Nz-D6P4_hewPR73DfVUKOOLhvA6O7_oboqILGawy0K3v3XKUGkRHQcvYr1kxNZZE9LMB0VsoMz_mJp1XiOESDeAAMO1x2fODR4xQo4XCGc009xmoW1zJ-CT5SA0ffrIMLUcT8jmztgksd5Nme_l8AAXMBJFxjC3dJJlZwii1mRbqXw41olwhNY-9xKdbudSRaXKBX9eFOEqmfzdmk9Bpz4_oJ9q-SlnAnMNTAB3VGHfpglS0HKGI" />
+                            <div class="relative p-8 h-full flex flex-col justify-end"><h4 class="font-headline text-2xl mb-2 text-on-surface">Поиск редкостей</h4><p class="text-secondary text-sm font-light">Доступ к аукционам и закрытым коллекциям.</p></div>
+                        </div>
+                        <div class="bg-primary p-8 rounded-lg flex flex-col justify-between cursor-pointer" onclick="javascript:void(0)">
+                            <div class="flex justify-between items-start"><span class="material-symbols-outlined text-on-primary text-4xl">verified_user</span><span class="font-label text-[10px] uppercase text-on-primary tracking-widest">Юридическая чистота</span></div>
+                            <div class="text-on-primary"><h4 class="font-headline text-2xl mb-2">Гарантия сделки</h4><p class="text-on-primary/80 text-sm font-light">Полная проверка истории и технического состояния каждого автомобиля.</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter / Footer-CTA -->
+        <section class="py-32 border-t border-outline-variant/10">
+            <div class="container mx-auto px-8 text-center">
+                <h2 class="font-headline text-4xl font-light mb-8 italic">Подпишитесь на закрытый дайджест</h2>
+                <div class="max-w-xl mx-auto flex gap-4">
+                    <input class="flex-grow bg-transparent border-b border-outline-variant/30 py-4 focus:outline-none focus:border-primary transition-colors text-on-surface font-light" placeholder="Ваш e-mail" type="email" />
+                       <a href="/закрытый/index.html" style="text-primary :font-label text-sm uppercase tracking-widest hover;text-on-surface : transition-colors ">Вступить</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- BottomNavBar (Mobile Only) -->
+    <nav class="md:hidden fixed bottom-0 w-full z-50 bg-[#131313]/90 backdrop-blur-2xl no-line bg-gradient-to-t from-[#0e0e0e] to-transparent shadow-[0_-10px_40px_rgba(0,0,0,0.5)]">
+        <div class="flex justify-around items-center h-24 pb-6 px-4 w-full">
+            <div onclick="javascript:void(0)" class="flex flex-col items-center justify-center text-[#e9c176] scale-110 transition-transform cursor-pointer"><span class="material-symbols-outlined">home</span><span class="font-['Manrope'] text-[10px] uppercase tracking-tighter mt-1">Главная</span></div>
+            <div onclick="javascript:void(0)" class="flex flex-col items-center justify-center text-[#c5c6ca] opacity-60 hover:opacity-100 transition-opacity cursor-pointer"><span class="material-symbols-outlined">directions_car</span><span class="font-['Manrope'] text-[10px] uppercase tracking-tighter mt-1">Каталог</span></div>
+            <div onclick="javascript:void(0)" class="flex flex-col items-center justify-center text-[#c5c6ca] opacity-60 hover:opacity-100 transition-opacity cursor-pointer"><span class="material-symbols-outlined">calendar_today</span><span class="font-['Manrope'] text-[10px] uppercase tracking-tighter mt-1">Записи</span></div>
+            <div onclick="javascript:void(0)" class="flex flex-col items-center justify-center text-[#c5c6ca] opacity-60 hover:opacity-100 transition-opacity cursor-pointer"><span class="material-symbols-outlined">person</span><span class="font-['Manrope'] text-[10px] uppercase tracking-tighter mt-1">Профиль</span></div>
+        </div>
+    </nav>
+
+    <footer class="bg-background pt-16 pb-32 md:pb-16 px-8 border-t border-outline-variant/5">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-lg font-['Noto_Serif'] font-bold text-[#e9c176] tracking-[0.2em] cursor-pointer" onclick="javascript:void(0)">ЛЮКС</div>
+            <div class="flex gap-8 text-[10px] uppercase tracking-[0.2em] text-secondary">
+                <a href="/палитика/index.html" class="hover:text-primary transition-colors">Политика</a>
+                <a href="/номер/index.html" class="hover:text-primary transition-colors">Контакты</a>
+                <a href="https://www.instagram.com/cristiano/?hl=ru" class="hover:text-primary transition-colors">Instagram</a>
+            </div>
+            <div class="text-secondary font-light text-xs">© 2026 Royal Drive. Все права защищены.</div>
+        </div>
+    </footer>
+
+    <script>
+        // Мобильное меню бургер
+        const menuBtn = document.getElementById('menuButton');
+        const closeMenuBtn = document.getElementById('closeMenuButton');
+        const mobileMenu = document.getElementById('mobileMenuPanel');
+        const overlay = document.getElementById('overlay');
+
+        function openMenu() {
+            mobileMenu.classList.remove('-translate-x-full');
+            overlay.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeMenu() {
+            mobileMenu.classList.add('-translate-x-full');
+            overlay.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        if (menuBtn) menuBtn.addEventListener('click', openMenu);
+        if (closeMenuBtn) closeMenuBtn.addEventListener('click', closeMenu);
+        if (overlay) overlay.addEventListener('click', closeMenu);
+
+        // Закрытие меню при клике на ссылку внутри мобильного меню
+        const mobileLinks = document.querySelectorAll('#mobileMenuPanel a');
+        mobileLinks.forEach(link => link.addEventListener('click', closeMenu));
+    </script>
+</body>
+</html>

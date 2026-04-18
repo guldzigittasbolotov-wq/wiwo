@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Royal Drive - Наша Коллекция</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@200;300;400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed-dim": "#e9c176",
+                        "surface-container": "#201f1f",
+                        "surface-container-highest": "#353534",
+                        "surface-bright": "#3a3939",
+                        "on-tertiary": "#382f1e",
+                        "inverse-surface": "#e5e2e1",
+                        "secondary": "#c5c6ca",
+                        "on-surface-variant": "#c4c7c7",
+                        "surface-container-low": "#1c1b1b",
+                        "outline-variant": "#444748",
+                        "tertiary-fixed": "#f0e0c8",
+                        "on-primary": "#412d00",
+                        "tertiary-fixed-dim": "#d3c5ad",
+                        "on-tertiary-fixed-variant": "#4f4533",
+                        "surface-variant": "#353534",
+                        "secondary-fixed": "#e2e2e6",
+                        "on-primary-container": "#997836",
+                        "primary": "#e9c176",
+                        "on-primary-fixed": "#261900",
+                        "error": "#ffb4ab",
+                        "tertiary-container": "#181104",
+                        "secondary-fixed-dim": "#c5c6ca",
+                        "tertiary": "#d3c5ad",
+                        "primary-container": "#1a1000",
+                        "on-secondary-fixed-variant": "#45474a",
+                        "primary-fixed": "#ffdea5",
+                        "on-background": "#e5e2e1",
+                        "on-secondary": "#2e3034",
+                        "surface-dim": "#131313",
+                        "surface-container-high": "#2a2a2a",
+                        "surface": "#131313",
+                        "surface-tint": "#e9c176",
+                        "inverse-primary": "#775a19",
+                        "inverse-on-surface": "#313030",
+                        "on-secondary-fixed": "#1a1c1f",
+                        "on-secondary-container": "#b7b8bc",
+                        "on-primary-fixed-variant": "#5d4201",
+                        "secondary-container": "#47494d",
+                        "on-tertiary-container": "#887c67",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-surface": "#e5e2e1",
+                        "error-container": "#93000a",
+                        "on-error": "#690005",
+                        "background": "#131313",
+                        "outline": "#8e9192",
+                        "on-tertiary-fixed": "#221b0b",
+                        "on-error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-header {
+            background: rgba(19, 19, 19, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body selection:bg-primary/30">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#131313]/80 backdrop-blur-xl flex justify-between items-center px-6 h-20 w-full">
+<div class="flex items-center">
+<span class="material-symbols-outlined text-[#e9c176] cursor-pointer">menu</span>
+</div>
+<div class="text-2xl font-['Noto_Serif'] text-[#e9c176] tracking-tighter uppercase font-bold">ROYAL DRIVE</div>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-[#e9c176] cursor-pointer">search</span>
+</div>
+</header>
+<main class="pt-32 pb-32 px-6 lg:px-12 max-w-7xl mx-auto">
+<!-- Headline Section -->
+<section class="mb-16">
+<h1 class="font-headline text-5xl md:text-7xl font-bold text-on-surface tracking-tight mb-4 opacity-90">Наша Коллекция</h1>
+<div class="w-24 h-1 bg-primary"></div>
+</section>
+<!-- Filters Section -->
+<section class="mb-12 overflow-x-auto no-scrollbar">
+<div class="flex space-x-8 items-center border-b border-outline-variant/10 pb-4 min-w-max">
+<button class="text-primary font-semibold tracking-widest text-xs uppercase border-b-2 border-primary pb-4 transition-all">Все</button>
+ <a href="/гипер/index.html"class="text-secondary/60 hover:text-primary font-medium tracking-widest text-xs uppercase pb-4 transition-all">Гиперкары</a>
+<!-- <button class="text-secondary/60 hover:text-primary font-medium tracking-widest text-xs uppercase pb-4 transition-all">Суперкары</button> -->
+ <a href="/супер/index.html"class="text-secondary/60 hover:text-primary font-medium tracking-widest text-xs uppercase pb-4 transition-all" >Суперкары</a>
+<a href="/класика/index.html" class="text-secondary/60 hover:text-primary font-medium tracking-widest text-xs uppercase pb-4 transition-all">Класика</a>
+</div>
+</section>
+<!-- Bento-style Grid for Car Cards -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+<!-- Card 1: Porsche 911 GT3 -->
+<div class="group relative bg-surface-container-high rounded-lg overflow-hidden flex flex-col transition-transform duration-500 hover:-translate-y-2">
+<div class="relative aspect-[16/10] overflow-hidden">
+<img class="w-full h-full object-cover transition-scale duration-700 group-hover:scale-105" data-alt="sleek silver Porsche 911 GT3 parked in a minimalist dark studio with dramatic top lighting highlighting its aerodynamic curves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXLLdKAqThxaZDxHqmsDqtSUSiduC9zFTg-NexFEC3ipYO_SJAqYKne4EHHz6HDUj1Q-EeVLi9-dTsYmYNRb0e4lDmDJWtY0rFe1GZDGrGs6qiC7eMPjQTnCgvvFtyJJdznZ2p154Sj0r0iu7qAe9kqr9lUN1MfshHqAVVddxuYhA7VAXEb9zKdr0pyx07lBcLSsIzs23M8Hia-wBhEYjGLAWTbTddjq6C88RHYtqwqZE4fu1Xf6jtZtoiXXBt1bvlxvozDq3NaG0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-high via-transparent to-transparent"></div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="font-headline text-2xl font-bold text-on-surface mb-2">Porsche 911 GT3</h3>
+<p class="text-xs tracking-widest text-secondary/50 uppercase">Precision Engineering</p>
+</div>
+<span class="text-primary font-bold text-xl">P28,500,000</span>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div class="flex items-center space-x-3 text-secondary/80">
+<span class="material-symbols-outlined text-primary text-lg">speed</span>
+<span class="text-sm font-light">510 л.с.</span>
+</div>
+<div class="flex items-center space-x-3 text-secondary/80">
+<span class="material-symbols-outlined text-primary text-lg">timer</span>
+<span class="text-sm font-light">3.4 сек (0-100)</span>
+</div>
+</div>
+<a href="/порш/index.html" class="mt-auto w-full py-4 bg-primary text-on-primary font-bold text-xs tracking-widest uppercase transition-all hover:bg-primary/90 active:scale-95"
+>Подробнее</a>
+</div>
+</div>
+<!-- Card 2: Ferrari SF90 Stradale -->
+<div class="group relative bg-surface-container-high rounded-lg overflow-hidden flex flex-col transition-transform duration-500 hover:-translate-y-2">
+<div class="relative aspect-[16/10] overflow-hidden">
+<img class="w-full h-full object-cover transition-scale duration-700 group-hover:scale-105" data-alt="vibrant rosso corsa Ferrari SF90 Stradale captured at a low angle on a dark asphalt road with moody evening atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGEXcWq99f-2WB3P78HDutXHRviM7lqQwZWK5EyaijztJc9pSoHK48exUKzAoTwvsa4c4X6y7JZzQ_OHJ_jGZAzKCeDMBQVsiY00dkRIqOPSiKNsRoLH5snVkwL3HbbLeHBb0hMGqEmkEVIRvnGljOxfIJ4kZiH1qVRaGpD6oSXUhPv9INnyRIfuLF5R5yDdm_5CXlsk6dw51HAwV2bsvpiaQi5QDFfb_pGgWBAiAZiJrKZsgS0y9BaHzWrVl5VmyqMeif9-VuJHA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-high via-transparent to-transparent"></div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="font-headline text-2xl font-bold text-on-surface mb-2">Ferrari SF90 Stradale</h3>
+<p class="text-xs tracking-widest text-secondary/50 uppercase">Hybrid Performance</p>
+
+</div>
+<span class="text-primary font-bold text-xl">P54,000,000</span>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div class="flex items-center space-x-3 text-secondary/80">
+<span class="material-symbols-outlined text-primary text-lg">speed</span>
+<span class="text-sm font-light">1000 л.с.</span>
+</div>
+<div class="flex items-center space-x-3 text-secondary/80">
+<span class="material-symbols-outlined text-primary text-lg">timer</span>
+<span class="text-sm font-light">2.5 сек (0-100)</span>
+</div>
+</div>
+<a href="/ферари/index.html" class="mt-auto w-full py-4 bg-primary text-on-primary font-bold text-xs tracking-widest uppercase transition-all hover:bg-primary/90 active:scale-95"
+>Подробнее</a>
+</div>
+</div>
+<!-- Card 3: Aston Martin DBS -->
+<div class="group relative bg-surface-container-high rounded-lg overflow-hidden flex flex-col transition-transform duration-500 hover:-translate-y-2">
+<div class="relative aspect-[16/10] overflow-hidden">
+<img class="w-full h-full object-cover transition-scale duration-700 group-hover:scale-105" data-alt="elegant dark emerald Aston Martin DBS parked in front of a modern glass architectural structure at dusk with soft ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5cgoxYvVZPGnb5-XxIpbRmbKJyxsUxtU78wgy2FJjqqyb5S8oTUH5efnvEYi46SQBxs0eExyCbBV-4j2lDXjR2ZVZ376ciGY7O-EjswNXENGEXQfBK0N9opWaWGjz1Fa3RK4cqagB-B7KTNZdTFFBpFTHt6eUZNs570sw2RnxjJ7YBgHRlQ-LS1x_Ppp8KTzLbwnft-G_grUEum2nXhiXQb-l7CiG2PU8mAZcK-oZWy0ypg8cghsHqfon1J06bLszdxc8WWaPCAY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-high via-transparent to-transparent"></div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="font-headline text-2xl font-bold text-on-surface mb-2">Aston Martin DBS</h3>
+<p class="text-xs tracking-widest text-secondary/50 uppercase">British Elegance</p>
+
+</div>
+<span class="text-primary font-bold text-xl">P32,000,000</span>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div class="flex items-center space-x-3 text-secondary/80">
+<span class="material-symbols-outlined text-primary text-lg">speed</span>
+<span class="text-sm font-light">715 л.с.</span>
+</div>
+<div class="flex items-center space-x-3 text-secondary/80">
+<span class="material-symbols-outlined text-primary text-lg">timer</span>
+<span class="text-sm font-light">3.4 сек (0-100)</span>
+</div>
+</div>
+<a href="/астин мартин/index.html" class="mt-auto w-full py-4 bg-primary text-on-primary font-bold text-xs tracking-widest uppercase transition-all hover:bg-primary/90 active:scale-95"
+>Подробнее</a>
+</div>
+</div>
+<!-- Card 4: Lamborghini Aventador -->
+<div class="group relative bg-surface-container-high rounded-lg overflow-hidden flex flex-col transition-transform duration-500 hover:-translate-y-2">
+<div class="relative aspect-[16/10] overflow-hidden">
+<img class="w-full h-full object-cover transition-scale duration-700 group-hover:scale-105" data-alt="aggressive matte black Lamborghini Aventador in a high-tech garage with neon accents and carbon fiber details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAaLnN1fXtVA7CMfWgKhrQSeCevQxDOodUCufxmmKna6TvUDGCJQvIuFsKBwuXowBpgsGA3-Ci49J6XUs-N-6ksM6lrjj1UvLgUcL-VGpFgqO8664Mn9RP1XMv9H-eVH0RyhKBPg7fzw37zMmcFYBXLADwNPGpaVUjYJecmgUE7x3WhuRvUn60GCeFqd3-f8ohQXPjKQXqlcK5Bz2K3YLRf5VQtpaDBI_pKjbjEycKulQJjJU4GvQ05YQhh8ew2mlABsr9qUMb5jk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-high via-transparent to-transparent"></div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="font-headline text-2xl font-bold text-on-surface mb-2">Lamborghini Aventador</h3>
+<p class="text-xs tracking-widest text-secondary/50 uppercase">V12 Masterpiece</p>
+</div>
+<span class="text-primary font-bold text-xl">P45,000,000</span>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div class="flex items-center space-x-3 text-secondary/80">
+<span class="material-symbols-outlined text-primary text-lg">speed</span>
+<span class="text-sm font-light">770 л.с.</span>
+</div>
+<div class="flex items-center space-x-3 text-secondary/80">
+<span class="material-symbols-outlined text-primary text-lg">timer</span>
+<span class="text-sm font-light">2.8 сек (0-100)</span>
+</div>
+</div>
+<a href="/ламбо/index.html" class="mt-auto w-full py-4 bg-primary text-on-primary font-bold text-xs tracking-widest uppercase transition-all hover:bg-primary/90 active:scale-95"
+>Подробнее</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#0e0e0e] w-full py-12 px-8 flex flex-col items-center space-y-6 w-full mt-auto">
+<div class="text-[#e9c176] font-serif italic text-xl">ROYAL DRIVE</div>
+<div class="flex flex-col items-center space-y-2">
+<a class="text-primary font-body text-sm tracking-widest" href="tel:+996500298102">+996 500298102</a>
+<p class="text-[#c5c6ca] font-['Manrope'] text-xs font-light tracking-normal">© 2026 ROYAL DRIVE. EXCELLENCE DEFINED.</p>
+</div>
+<div class="flex space-x-6">
+<a class="text-[#c5c6ca] hover:text-white transition-opacity font-['Manrope'] text-xs font-light tracking-normal" href="#">Privacy Policy</a>
+<a class="text-[#c5c6ca] hover:text-white transition-opacity font-['Manrope'] text-xs font-light tracking-normal" href="#">Terms of Service</a>
+<a class="text-[#c5c6ca] hover:text-white transition-opacity font-['Manrope'] text-xs font-light tracking-normal" href="#">Contact Concierge</a>
+</div>
+</footer>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center h-20 px-4 pb-4 bg-[#131313]/90 backdrop-blur-2xl z-50 rounded-t-lg shadow-[0_-4px_20px_rgba(0,0,0,0.5)]">
+<div class="flex flex-col items-center justify-center text-[#e9c176] font-bold cursor-pointer">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">directions_car</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest mt-1">Fleet</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#c5c6ca]/50 hover:text-[#e9c176] transition-all cursor-pointer">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest mt-1">Booking</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#c5c6ca]/50 hover:text-[#e9c176] transition-all cursor-pointer">
+<span class="material-symbols-outlined">workspace_premium</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest mt-1">Club</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#c5c6ca]/50 hover:text-[#e9c176] transition-all cursor-pointer">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest mt-1">Profile</span>
+</div>
+</nav>
+</body></html>
